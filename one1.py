@@ -15,6 +15,9 @@ class Book():
     def __len__(self):
         return self.pages
 
+    def __del__(self):
+        print("Your object is dead")
+
 b = Book("Python rocks","me", 200)
 print(b)
 print(len(b))
@@ -25,3 +28,9 @@ try:
     print(b)
 except:
     print("B not found")
+
+from moodule import mymodule
+from moodule.subpackage import sub
+
+sub.my_func()
+mymodule.my_func()
